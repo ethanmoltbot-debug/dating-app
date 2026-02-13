@@ -215,6 +215,12 @@ export default function usePushNotifications() {
           return;
         }
 
+        // DEBUG: Log device token for local testing
+        console.log("\n🔔 ===== DEVICE TOKEN (for APNs testing) =====");
+        console.log(`Token: ${token}`);
+        console.log("Copy this token and run: ./test-apns.sh <token>");
+        console.log("==========================================\n");
+
         const resp = await fetch("/api/push/register", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
