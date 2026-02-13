@@ -1,7 +1,6 @@
 const { getDefaultConfig } = require('expo/metro-config');
 const path = require('node:path');
 const fs = require('node:fs');
-const { FileStore } = require('metro-cache');
 const { reportErrorToRemote } = require('./__create/report-error-to-remote');
 const {
   handleResolveRequestError,
@@ -87,14 +86,7 @@ config.resolver.resolveRequest = (context, moduleName, platform) => {
 };
 
 const cacheDir = path.join(__dirname, 'caches');
-
-config.cacheStores = () => [
-  new FileStore({
-    root: path.join(cacheDir, '.metro-cache'),
-  }),
-];
 config.resetCache = false;
-config.fileMapCacheDirectory = cacheDir;
 config.reporter = {
   ...config.reporter,
   update: (event) => {
