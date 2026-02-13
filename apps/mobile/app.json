@@ -60,9 +60,7 @@
         "projectId": "58013c33-6aa4-4c23-a748-f8988eade6d1"
       }
     },
-    "runtimeVersion": {
-      "policy": "appVersion"
-    },
+    "runtimeVersion": "1.0.0",
     "owner": "ethanserb"
   }
 }
