@@ -27,22 +27,7 @@
       "package": "xyz.create.CreateExpoEnvironment"
     },
     "plugins": [
-      [
-        "expo-router",
-        {
-          "sitemap": false
-        }
-      ],
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain"
-        }
-      ],
-      "expo-font",
-      "expo-secure-store"
+      "expo-router"
     ],
     "web": {
       "bundler": "metro",
