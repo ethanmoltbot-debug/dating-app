@@ -6,7 +6,10 @@
   "build": {
     "production": {},
     "preview": {
-      "distribution": "internal"
+      "distribution": "internal",
+      "cache": {
+        "disabled": true
+      }
     },
     "development": {
       "developmentClient": true,
