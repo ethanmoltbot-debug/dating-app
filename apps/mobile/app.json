@@ -40,25 +40,8 @@
           "resizeMode": "contain"
         }
       ],
-      "expo-audio",
-      [
-        "expo-build-properties",
-        {
-          "ios": {
-            "useFrameworks": "static"
-          }
-        }
-      ],
-      [
-        "expo-video",
-        {
-          "supportsBackgroundPlayback": true,
-          "supportsPictureInPicture": true
-        }
-      ],
       "expo-font",
-      "expo-secure-store",
-      "expo-web-browser"
+      "expo-secure-store"
     ],
     "web": {
       "bundler": "metro",
