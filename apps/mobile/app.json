@@ -26,9 +26,7 @@
       ],
       "package": "xyz.create.CreateExpoEnvironment"
     },
-    "plugins": [
-      "expo-router"
-    ],
+    "plugins": [],
     "web": {
       "bundler": "metro",
       "favicon": "./assets/images/favicon.png"
