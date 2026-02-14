@@ -7,6 +7,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { Toaster } from 'sonner-native';
 import { AlertModal } from './polyfills/web/alerts.web';
 import './global.css';
+import { registerForPushNotifications, setupNotificationListeners } from './services/pushNotifications';
 
 const GlobalErrorReporter = () => {
   useEffect(() => {
@@ -33,6 +34,20 @@ const GlobalErrorReporter = () => {
 };
 
 const Wrapper = memo(() => {
+  useEffect(() => {
+    // Initialize push notifications on app startup
+    const initializePushNotifications = async () => {
+      try {
+        await registerForPushNotifications();
+        setupNotificationListeners();
+      } catch (error) {
+        console.warn('Push notifications initialization failed:', error);
+      }
+    };
+
+    initializePushNotifications();
+  }, []);
+
   return (
     <ErrorBoundaryWrapper>
       <SafeAreaProvider

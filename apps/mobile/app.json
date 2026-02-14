@@ -10,7 +10,6 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.createinc.ebfa188646814a98ab82c390b0927406",
-      "deploymentTarget": "13.4",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
@@ -26,7 +25,10 @@
       ],
       "package": "xyz.create.CreateExpoEnvironment"
     },
-    "plugins": [],
+    "plugins": [
+      "expo-notifications",
+      "expo-asset"
+    ],
     "web": {
       "bundler": "metro",
       "favicon": "./assets/images/favicon.png"
@@ -41,7 +43,8 @@
       },
       "eas": {
         "projectId": "58013c33-6aa4-4c23-a748-f8988eade6d1"
-      }
+      },
+      "apnsBackendUrl": "https://many-numbers-accept.loca.lt"
     },
     "runtimeVersion": "1.0.0",
     "owner": "ethanserb"

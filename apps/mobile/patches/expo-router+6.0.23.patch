@@ -48,3 +48,21 @@ index b9535b5..03fd8ee 100644
          return () => {
              // https://github.com/facebook/react-native/commit/6d1aca806cee86ad76de771ed3a1cc62982ebcd7
              subscription?.remove?.();
+diff --git a/node_modules/expo-router/ios/ExpoHead.podspec b/node_modules/expo-router/ios/ExpoHead.podspec
+index 4205de5..29fe7e2 100644
+--- a/node_modules/expo-router/ios/ExpoHead.podspec
++++ b/node_modules/expo-router/ios/ExpoHead.podspec
+@@ -26,8 +26,12 @@ Pod::Spec.new do |s|
+   s.static_framework = true
+ 
+   s.dependency 'ExpoModulesCore'
++  s.dependency 'RNScreens'
+   
+-  add_dependency(s, "RNScreens")
++  begin
++    add_dependency(s, "RNScreens") rescue nil
++  rescue
++  end
+ 
+   # Swift/Objective-C compatibility
+   s.pod_target_xcconfig = {
